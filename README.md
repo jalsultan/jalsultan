@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**jalsultan/jalsultan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Jamaan, an Electrical Engineering student at King Khalid University, 
+focused on VLSI and embedded systems.
 
-Here are some ideas to get you started:
+- 🔭 I'm currently working on my senior capstone
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 I'm currently learning embedded development (ESP32) and strengthening 
+  my C++
+  
+- 🎯 Aiming for a research-focused MS in VLSI/Embedded SystemS
+
+- 💬 Ask me about EE coursework, capstone projects, or grad school prep
+
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/jamaan-alsultan-b79761264/)
