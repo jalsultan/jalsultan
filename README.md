@@ -8,7 +8,7 @@ focused on VLSI and embedded systems.
 - 🌱 I'm currently learning embedded development (ESP32) and strengthening 
   my C++
   
-- 🎯 Aiming for a research-focused MS in VLSI/Embedded SystemS
+- 🎯 Aiming for a research-focused MS in VLSI/Embedded Systems
 
 - 💬 Ask me about EE coursework, capstone projects, or grad school prep
 
